@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>{{ title or page.title }} · {{ site.title }}</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="{{ description or site.description }}">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta name="robots" content="index,follow">
+  <!-- GA4 (tuỳ chọn): dán Measurement ID -->
+  {# <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config','G-XXXX');</script> --> #}
+</head>
+<body>
+<header class="wrap">
+  <a href="/" class="logo">Ghost Engine</a>
+  <nav>
+    <a href="/">Trang chủ</a>
+    <a href="/about/">About</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  {{ content | safe }}
+</main>
+
+<footer class="wrap">
+  <section class="sub">
+    <h3>Nhận template mới mỗi tuần</h3>
+    <p>Đăng ký để nhận bộ template và mẹo viết email hiệu quả.</p>
+    <!-- Thay bằng embed form Beehiiv/Substack -->
+    <div id="signup">
+      <!-- Beehiiv embed (thay data-publication) -->
+      <!-- <script async src="https://embeds.beehiiv.com/xxx.js" data-publication="xxx"></script> -->
+      <!-- Hoặc Substack -->
+      <!-- <iframe src="https://substack.com/embed" width="100%" height="150" style="background:#fff;" frameborder="0"></iframe> -->
+    </div>
+  </section>
+  <p class="tiny">Disclosure: Một số liên kết là affiliate. Bạn không trả thêm phí.</p>
+</footer>
+</body>
+</html>

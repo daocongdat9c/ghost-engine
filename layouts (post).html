@@ -1,0 +1,8 @@
+---
+layout: base.njk
+---
+<article>
+  <h1>{{ title }}</h1>
+  <p class="meta">Cập nhật: {{ last_updated or page.date | dateIso }}</p>
+  {{ content | safe }}
+</article>

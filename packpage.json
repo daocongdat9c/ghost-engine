@@ -1,0 +1,14 @@
+{
+  "name": "ghost-engine",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate.js",
+    "build": "eleventy",
+    "start": "eleventy --serve --port=8080"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^2.0.1",
+    "papaparse": "^5.4.1"
+  }
+}
